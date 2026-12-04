@@ -9,6 +9,7 @@
     "common.ServerGamePacketListenerImplMixin"
   ],
   "client": [
+    "accessors.SlotAccessor",
     "client.CreativeModeInventoryScreenMixin",
     "client.GameRendererMixin",
     "client.PlayerItemInHandLayerMixin",

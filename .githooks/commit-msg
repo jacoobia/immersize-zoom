@@ -1,0 +1,13 @@
+#!/bin/sh
+# Single line "<feat|fix|chore|doc>: <summary>", summary 10 words max
+msg=$(grep -v '^#' "$1" | sed '/^[[:space:]]*$/d')
+case "$msg" in Merge\ *) exit 0 ;; esac
+
+lines=$(printf '%s\n' "$msg" | wc -l)
+words=$(printf '%s' "${msg#*: }" | wc -w)
+
+if [ "$lines" -ne 1 ] || [ "$words" -gt 10 ] || ! printf '%s' "$msg" | grep -Eq '^(feat|fix|chore|doc): [^ ]'; then
+    echo "commit-msg: use one line '<feat|fix|chore|doc>: <summary>', 10 words max"
+    echo "  got: $msg"
+    exit 1
+fi

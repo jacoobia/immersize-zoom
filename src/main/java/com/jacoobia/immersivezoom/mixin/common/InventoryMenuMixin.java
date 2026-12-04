@@ -13,8 +13,8 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
-import static com.jacoobia.immersivezoom.common.Constants.SPYGLASS_SLOT_X;
-import static com.jacoobia.immersivezoom.common.Constants.SPYGLASS_SLOT_Y;
+import static com.jacoobia.immersivezoom.common.Constants.DEFAULT_SPYGLASS_SLOT_X;
+import static com.jacoobia.immersivezoom.common.Constants.DEFAULT_SPYGLASS_SLOT_Y;
 import static org.apache.commons.lang3.math.NumberUtils.INTEGER_ONE;
 
 /**
@@ -25,9 +25,10 @@ import static org.apache.commons.lang3.math.NumberUtils.INTEGER_ONE;
 @Mixin(InventoryMenu.class)
 public class InventoryMenuMixin {
 
+    // Starts at the default position; the client moves its copy to the configured one when the inventory opens
     @Inject(method = "<init>", at = @At("TAIL"))
     private void addCustomSlot(Inventory playerInventory, boolean active, Player owner, CallbackInfo callback) {
-        SpyglassSlot slot = new SpyglassSlot(owner, SPYGLASS_SLOT_X, SPYGLASS_SLOT_Y);
+        SpyglassSlot slot = new SpyglassSlot(owner, DEFAULT_SPYGLASS_SLOT_X, DEFAULT_SPYGLASS_SLOT_Y);
         ((InventoryMenuAccessor)this).invokeAddSlot(slot);
     }
 

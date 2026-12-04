@@ -31,10 +31,11 @@ public class Constants {
     public static final boolean DEFAULT_BELT_SWAY = true;
     public static final boolean DEFAULT_ZOOM_SOUND = true;
 
-    public static final int SPYGLASS_SLOT_X = 77;
-    public static final int SPYGLASS_SLOT_Y = 44;
-    public static final int CREATIVE_SPYGLASS_SLOT_X = 127;
-    public static final int CREATIVE_SPYGLASS_SLOT_Y = 20;
+    public static final int DEFAULT_SPYGLASS_SLOT_X = 77;
+    public static final int DEFAULT_SPYGLASS_SLOT_Y = 44;
+    public static final int DEFAULT_CREATIVE_SPYGLASS_SLOT_X = 127;
+    public static final int DEFAULT_CREATIVE_SPYGLASS_SLOT_Y = 20;
+    public static final int SPYGLASS_SLOT_OFFSET_LIMIT = 512;
 
     public static final ResourceLocation EMPTY_SLOT_SPYGLASS =
             ResourceLocation.fromNamespaceAndPath(MOD_ID,"item/empty_slot_spyglass");

@@ -6,9 +6,14 @@ import net.neoforged.neoforge.common.ModConfigSpec;
 
 import static com.jacoobia.immersivezoom.common.Constants.DEFAULT_BELT_PLACEMENT;
 import static com.jacoobia.immersivezoom.common.Constants.DEFAULT_BELT_SWAY;
+import static com.jacoobia.immersivezoom.common.Constants.DEFAULT_CREATIVE_SPYGLASS_SLOT_X;
+import static com.jacoobia.immersivezoom.common.Constants.DEFAULT_CREATIVE_SPYGLASS_SLOT_Y;
 import static com.jacoobia.immersivezoom.common.Constants.DEFAULT_RENDER_BELT_SPYGLASSES;
 import static com.jacoobia.immersivezoom.common.Constants.DEFAULT_SHOW_BELT_SPYGLASS;
+import static com.jacoobia.immersivezoom.common.Constants.DEFAULT_SPYGLASS_SLOT_X;
+import static com.jacoobia.immersivezoom.common.Constants.DEFAULT_SPYGLASS_SLOT_Y;
 import static com.jacoobia.immersivezoom.common.Constants.DEFAULT_ZOOM_SOUND;
+import static com.jacoobia.immersivezoom.common.Constants.SPYGLASS_SLOT_OFFSET_LIMIT;
 
 public class ClientConfig {
 
@@ -38,6 +43,26 @@ public class ClientConfig {
             .comment(Translations.Config.ZOOM_SOUND_TOOLTIP)
             .translation(Translations.Config.ZOOM_SOUND)
             .define("zoomSound", DEFAULT_ZOOM_SOUND);
+
+    public static final ModConfigSpec.IntValue SPYGLASS_SLOT_X = BUILDER
+            .comment(Translations.Config.SPYGLASS_SLOT_X_TOOLTIP)
+            .translation(Translations.Config.SPYGLASS_SLOT_X)
+            .defineInRange("spyglassSlotX", DEFAULT_SPYGLASS_SLOT_X, -SPYGLASS_SLOT_OFFSET_LIMIT, SPYGLASS_SLOT_OFFSET_LIMIT);
+
+    public static final ModConfigSpec.IntValue SPYGLASS_SLOT_Y = BUILDER
+            .comment(Translations.Config.SPYGLASS_SLOT_Y_TOOLTIP)
+            .translation(Translations.Config.SPYGLASS_SLOT_Y)
+            .defineInRange("spyglassSlotY", DEFAULT_SPYGLASS_SLOT_Y, -SPYGLASS_SLOT_OFFSET_LIMIT, SPYGLASS_SLOT_OFFSET_LIMIT);
+
+    public static final ModConfigSpec.IntValue CREATIVE_SPYGLASS_SLOT_X = BUILDER
+            .comment(Translations.Config.CREATIVE_SPYGLASS_SLOT_X_TOOLTIP)
+            .translation(Translations.Config.CREATIVE_SPYGLASS_SLOT_X)
+            .defineInRange("creativeSpyglassSlotX", DEFAULT_CREATIVE_SPYGLASS_SLOT_X, -SPYGLASS_SLOT_OFFSET_LIMIT, SPYGLASS_SLOT_OFFSET_LIMIT);
+
+    public static final ModConfigSpec.IntValue CREATIVE_SPYGLASS_SLOT_Y = BUILDER
+            .comment(Translations.Config.CREATIVE_SPYGLASS_SLOT_Y_TOOLTIP)
+            .translation(Translations.Config.CREATIVE_SPYGLASS_SLOT_Y)
+            .defineInRange("creativeSpyglassSlotY", DEFAULT_CREATIVE_SPYGLASS_SLOT_Y, -SPYGLASS_SLOT_OFFSET_LIMIT, SPYGLASS_SLOT_OFFSET_LIMIT);
 
     public static final ModConfigSpec SPEC = BUILDER.build();
 

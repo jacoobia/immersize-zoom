@@ -30,6 +30,14 @@ public class Translations {
         public static final String BELT_SWAY_TOOLTIP = "immersive_zoom.configuration.beltSway.tooltip";
         public static final String ZOOM_SOUND ="immersive_zoom.configuration.zoomSound";
         public static final String ZOOM_SOUND_TOOLTIP = "immersive_zoom.configuration.zoomSound.tooltip";
+        public static final String SPYGLASS_SLOT_X = "immersive_zoom.configuration.spyglassSlotX";
+        public static final String SPYGLASS_SLOT_X_TOOLTIP = "immersive_zoom.configuration.spyglassSlotX.tooltip";
+        public static final String SPYGLASS_SLOT_Y = "immersive_zoom.configuration.spyglassSlotY";
+        public static final String SPYGLASS_SLOT_Y_TOOLTIP = "immersive_zoom.configuration.spyglassSlotY.tooltip";
+        public static final String CREATIVE_SPYGLASS_SLOT_X = "immersive_zoom.configuration.creativeSpyglassSlotX";
+        public static final String CREATIVE_SPYGLASS_SLOT_X_TOOLTIP = "immersive_zoom.configuration.creativeSpyglassSlotX.tooltip";
+        public static final String CREATIVE_SPYGLASS_SLOT_Y = "immersive_zoom.configuration.creativeSpyglassSlotY";
+        public static final String CREATIVE_SPYGLASS_SLOT_Y_TOOLTIP = "immersive_zoom.configuration.creativeSpyglassSlotY.tooltip";
 
         public static Component beltPlacement(BeltPlacement placement) {
             return Component.translatable(BELT_PLACEMENT + "." + placement.name().toLowerCase(Locale.ROOT));
